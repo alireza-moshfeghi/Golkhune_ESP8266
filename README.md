@@ -16,11 +16,12 @@
 ## 📸 System Preview
 
 <div align="center">
-
-| Dashboard View | Control Panel |
-|----------------|---------------|
-| <img src="image/screenshot_1.jpg" width="250"> | <img src="image/screenshot_2.jpg" width="250"> |
-
+  <table>
+    <tr>
+      <td align="center"><img src="image/screenshot_1.jpg" alt="Dashboard"></td>
+      <td align="center"><img src="image/screenshot_2.jpg" alt="Settings"></td>
+    </tr>
+  </table>
 </div>
 
 ---
