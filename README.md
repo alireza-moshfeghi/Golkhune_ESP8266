@@ -91,7 +91,7 @@ This middleware can be installed on **NodeMCU** and **Wemos D1** development boa
 
 ### Step 1: Clone the repository
 ```bash
-git clone https://github.com/yourusername/golkhune-esp8266.git
+git clone https://github.com/alireza-moshfeghi/Golkhune_ESP8266.git
 ```
 
 ### Step 2: Open in Arduino IDE
