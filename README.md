@@ -139,7 +139,7 @@ From the web interface you can:
 
 ## 💻 Serial Monitor Commands
 
-Connect to the board via Serial Monitor (baud rate: 115200) and use these commands:
+Connect to the board via Serial Monitor (baud rate: 9600) and use these commands:
 
 ### Status Command
 Get current temperature, humidity and brightness:
