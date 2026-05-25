@@ -89,9 +89,9 @@ This middleware can be installed on **NodeMCU** and **Wemos D1** development boa
 ## ⚙️ Installation
 
 ### Step 1: Clone the repository
-\`\`\`bash
+```bash
 git clone https://github.com/yourusername/golkhune-esp8266.git
-\`\`\`
+```
 
 ### Step 2: Open in Arduino IDE
 - Install ESP8266 board package (if not already installed)
@@ -142,7 +142,7 @@ Connect to the board via Serial Monitor (baud rate: 115200) and use these comman
 
 ### Status Command
 Get current temperature, humidity and brightness:
-\`\`\`
+```
 Golkhune> status
 Temperature: 28°C
 Humidity: 53%
@@ -152,11 +152,11 @@ Minimum temperature: 25°C
 Maximum temperature: 31°C
 Minimum humidity: 54%
 Maximum humidity: 68%
-\`\`\`
+```
 
 ### Output Command
 Check the status of all relays:
-\`\`\`
+```
 Golkhune> output
 Heater: ON
 Cooler: OFF
@@ -164,11 +164,11 @@ Fog_maker: OFF
 Fan: ON
 Bulb: OFF
 Water_pump: OFF
-\`\`\`
+```
 
 ### Control Command
 Check status of bulb and water pump, then control them:
-\`\`\`
+```
 Golkhune> control
 bulb => OFF
 water_pump => ON
@@ -178,11 +178,11 @@ bulb => ON
 
 Golkhune> water_pump
 water_pump => OFF
-\`\`\`
+```
 
 ### Settings Command
 View all settings and modify them:
-\`\`\`
+```
 Golkhune> settings
 access_point_name: Golkhune
 access_point_pass: 
@@ -198,7 +198,7 @@ Access point name saved successfully.
 
 Golkhune> delay_time=20
 Delay time saved successfully.
-\`\`\`
+```
 
 > **Note:** If you have forgotten the access point password, you can view it using the \`settings\` command in the serial monitor.
 
@@ -221,21 +221,21 @@ Delay time saved successfully.
 
 ### Change Wi-Fi SSID
 Use serial command:
-\`\`\`
+```
 Golkhune> access_point_name=MyGreenhouse
-\`\`\`
+```
 
 ### Change Temperature Thresholds
-\`\`\`
+```
 Golkhune> set_min_temperature=18
 Golkhune> set_max_temperature=32
-\`\`\`
+```
 
 ### Change Humidity Thresholds
-\`\`\`
+```
 Golkhune> set_min_humidity=45
 Golkhune> set_max_humidity=75
-\`\`\`
+```
 
 ---
 
